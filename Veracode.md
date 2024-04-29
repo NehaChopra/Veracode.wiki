@@ -29,5 +29,7 @@ By bringing the full benefits of the cloud together with automated application a
 
 
 [Veracode Explained](https://www.youtube.com/watch?v=Ippcu3kEtqY&ab_channel=BroadcomInfrastructureSoftware) 
+
 [Run a Pipeline Scan in Your CI/CD Environment](https://www.youtube.com/watch?v=Mv9R615B_34&list=PLeiyXUuWBjKE5Ox7DWPabq3edYQdn6vTE&ab_channel=VERACODE)
+
 [Veracode Static Analysis Solution](https://www.youtube.com/watch?v=N24SngdTohU)
