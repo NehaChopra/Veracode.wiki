@@ -25,4 +25,9 @@ Veracode provides several [integrations](https://docs.veracode.com/r/Veracode_I
 A Cloud-Native Solution
 Veracode delivers a cloud-native solution for managing risk across your entire application portfolio. Our expertise is based on analyzing customer programs for more than a decade.
 Gain unprecedented visibility into application status across all common testing types in a centralized view.
-By bringing the full benefits of the cloud together with automated application analysis in the pipeline and on-demand expertise, Veracode enables developers, unifies teams and processes, and effortlessly scales your program as your business evolves.Welcome to the Veracode wiki!
+By bringing the full benefits of the cloud together with automated application analysis in the pipeline and on-demand expertise, Veracode enables developers, unifies teams and processes, and effortlessly scales your program as your business evolves. Welcome to the Veracode wiki!
+
+
+[Veracode Explained](https://www.youtube.com/watch?v=Ippcu3kEtqY&ab_channel=BroadcomInfrastructureSoftware) 
+[Run a Pipeline Scan in Your CI/CD Environment](https://www.youtube.com/watch?v=Mv9R615B_34&list=PLeiyXUuWBjKE5Ox7DWPabq3edYQdn6vTE&ab_channel=VERACODE)
+[Veracode Static Analysis Solution](https://www.youtube.com/watch?v=N24SngdTohU)
