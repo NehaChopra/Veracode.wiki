@@ -35,3 +35,6 @@ By bringing the full benefits of the cloud together with automated application a
 [Veracode Static Analysis Solution](https://www.youtube.com/watch?v=N24SngdTohU)
 
 [Veracode Videos](https://www.youtube.com/@VeracodeInc)
+
+[Veracode’s software testing solution](https://www.veracode.com/security/software-testing-process#:~:text=Veracode's%20software%20testing%20solution&text=This%20test%20process%20analyzes%20all,application's%20data%20and%20control%20paths.')
+
